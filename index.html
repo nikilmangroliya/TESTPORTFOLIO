@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chintan Mangroliya — Software Engineer &amp; Project Lead</title>
+    <meta name="description" content="Chintan Mangroliya — Full-Stack Software Engineer & Project Lead with 2.5+ years building scalable web apps with React.js, Next.js, NestJS, Node.js, PostgreSQL, Prisma, and AWS.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css?v=23">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+</head>
+<body class="is-loading">
+
+    <!-- PRELOADER (c h i n t a n . staggered + drop-in dot) -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="preloader__inner">
+            <div class="preloader__mark">
+                <span class="preloader-nick" aria-label="chintan.">
+                    <span class="p-char p-1">c</span><span class="p-char p-2">h</span><span class="p-char p-3">i</span><span class="p-char p-4">n</span><span class="p-char p-5">t</span><span class="p-char p-6">a</span><span class="p-char p-7">n</span><span class="p-dot">.</span>
+                </span>
+            </div>
+            <span class="preloader__mono preloader__right">SOFTWARE ENGINEER</span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a href="#hero" class="brand" aria-label="chintan. Home">
+                <span class="brand-nick">chintan<span class="dot-accent">.</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#approach" class="nav-link">Impact</a>
+                <a href="#disciplines" class="nav-link">Engineering</a>
+                <a href="#value" class="nav-link">Experience</a>
+                <a href="#methods" class="nav-link">Skills</a>
+                <a href="#contact-cta" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact-cta" class="btn btn-black-sq">Contact me</a>
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-drawer" id="mobileDrawer">
+            <a href="#approach">Impact</a>
+            <a href="#disciplines">Engineering</a>
+            <a href="#value">Experience</a>
+            <a href="#methods">Skills</a>
+            <a href="#contact-cta">Contact</a>
+            <a href="#contact-cta" class="btn btn-black-sq">Contact me</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero-section" id="hero" data-theme="light">
+            <div class="hero-stage">
+                <div class="hero-bg-gradient" aria-hidden="true"></div>
+                <svg class="hero-split-svg" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+                    <line class="hero-split-line hero-split-main" x1="755" y1="0" x2="465" y2="800" stroke="#eef2f6" stroke-width="6" />
+                    <line class="hero-split-line hero-split-branch" x1="620" y1="372" x2="0" y2="438" stroke="#eef2f6" stroke-width="6" />
+                    <line class="hero-split-line hero-split-branch" x1="292" y1="0" x2="322" y2="404" stroke="#eef2f6" stroke-width="6" />
+                    <line class="hero-split-line hero-split-branch" x1="668" y1="240" x2="1085" y2="800" stroke="#eef2f6" stroke-width="6" />
+                    <line class="hero-split-line hero-split-branch-2" x1="895" y1="544" x2="1138" y2="0" stroke="#eef2f6" stroke-width="6" />
+                    <line class="hero-split-line hero-split-branch-2" x1="1032" y1="238" x2="1440" y2="624" stroke="#eef2f6" stroke-width="6" />
+                </svg>
+
+                <div class="hero-inner">
+                    <div class="hero-left">
+                        <div class="hero-top-group">
+                            <h1 class="hero-title">
+                                Engineering scalable<br>
+                                full-stack systems<br>
+                                that ship fast
+                            </h1>
+                        </div>
+
+                        <div class="hero-bottom">
+                            <span class="hero-bonjour">Chintan Mangroliya</span>
+                            <p class="hero-sub">
+                                Project Lead &amp; Full-Stack Engineer with 2.5+ years of experience building production platforms with React.js, Next.js, NestJS, PostgreSQL, Prisma, and AWS.
+                            </p>
+                            <a href="#contact-cta" class="btn btn-black-sq">Contact me</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-right">
+                        <div class="hero-portrait-wrap">
+                            <img src="chintan-portrait.png?v=1" alt="Chintan Mangroliya — Software Engineer &amp; Project Lead" class="hero-portrait" decoding="async">
+                        </div>
+
+                        <!-- Floating Stack Badges around Portrait -->
+                        <div class="hero-tool-badge tool-next">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#0A0F1C"/><path d="M8.5 16V8l7 8.5M15.5 8v5" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/></svg>
+                            <span>Next.js &amp; React</span>
+                        </div>
+
+                        <div class="hero-tool-badge tool-nest">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke="#E0234E" stroke-width="1.8"/><circle cx="12" cy="12" r="2.5" fill="#E0234E"/></svg>
+                            <span>NestJS &amp; Node</span>
+                        </div>
+
+                        <div class="hero-tool-badge tool-postgres">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.8" fill="#2563EB" fill-opacity="0.2" stroke="#2563EB" stroke-width="1.7"/><path d="M5 6v6c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V6M5 12v6c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8v-6" stroke="#2563EB" stroke-width="1.7"/></svg>
+                            <span>PostgreSQL &amp; Prisma</span>
+                        </div>
+
+                        <div class="hero-tool-badge tool-aws">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 16c4 3 10 3 14 0" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M7 11l3-5 3 5M14 11l2-5 2 5" stroke="#0A0F1C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span>AWS &amp; Docker</span>
+                        </div>
+
+                        <div class="hero-tool-badge tool-ts">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="#2563EB"/><text x="12" y="16" text-anchor="middle" fill="#FFFFFF" font-family="Geist Mono, monospace" font-size="9.5" font-weight="700">TS</text></svg>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4-COLUMN METRICS + SPLIT STATEMENT + KEY ACHIEVEMENTS -->
+        <section class="metrics-section" id="approach" data-theme="light">
+            <div class="container">
+                <div class="metrics-grid">
+                    <div class="metric-col reveal">
+                        <div class="metric-val" data-count="5500" data-suffix="+">5500+</div>
+                        <p class="metric-desc">Students served on STEMBOTIX LMS</p>
+                    </div>
+                    <div class="metric-col reveal">
+                        <div class="metric-val" data-count="237" data-suffix="+">237+</div>
+                        <p class="metric-desc">Institutes &amp; 127+ instructors supported</p>
+                    </div>
+                    <div class="metric-col reveal">
+                        <div class="metric-val" data-count="81" data-suffix="+">81+</div>
+                        <p class="metric-desc">Products &amp; platform modules shipped</p>
+                    </div>
+                    <div class="metric-col reveal">
+                        <div class="metric-val" data-count="7" data-suffix=" Devs">7 Devs</div>
+                        <p class="metric-desc">Cross-functional team led &amp; mentored</p>
+                    </div>
+                </div>
+
+                <div class="split-statement reveal">
+                    <h2 class="statement-heading">
+                        From architecture to production.<br>
+                        <span class="muted-ink">Full product ownership built for scale, speed, and reliability.</span>
+                    </h2>
+                    <div class="statement-right">
+                        <p class="statement-body">
+                            I lead engineering teams, collaborate directly with clients, and accelerate delivery with AI-assisted workflows using Cursor and Antigravity.
+                        </p>
+                        <a href="#disciplines" class="btn btn-soft-sq">Explore engineering ↗</a>
+                    </div>
+                </div>
+
+                <!-- Key Achievements (3-Column Strip from Resume) -->
+                <div class="cert-strip reveal">
+                    <div class="cert-card">
+                        <div class="cert-logo" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="1.8"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5" stroke="currentColor" stroke-width="1.8"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <span class="chamfer-tag">ACHIEVEMENT</span>
+                            <h3>Full Product Ownership</h3>
+                            <p>Managed end-to-end development, AWS cloud infrastructure, CI/CD deployments, and production support.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-logo" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M17 14c2.2 0 4 1.5 4 4" stroke="currentColor" stroke-width="1.6"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <span class="chamfer-tag">LEADERSHIP</span>
+                            <h3>Team Leadership</h3>
+                            <p>Led and coordinated a team of 6–7 developers to successfully deliver client requirements on schedule.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-logo" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <span class="chamfer-tag">AI WORKFLOWS</span>
+                            <h3>AI-Powered Productivity</h3>
+                            <p>Accelerated development cycles and code quality using Cursor and Antigravity AI-assisted workflows.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THREE DISCIPLINES (COBALT CARDS) -->
+        <section class="disciplines-section" id="disciplines" data-theme="dark">
+            <div class="container">
+                <div class="disciplines-head reveal">
+                    <h2 class="section-heading">
+                        Three pillars. One engineering standard.<br>
+                        <span class="muted-ink">Frontend craft, resilient APIs, and cloud scale.</span>
+                    </h2>
+                    <a href="#value" class="btn btn-black-sq">View experience</a>
+                </div>
+
+                <div class="disciplines-grid">
+                    <!-- Card 1 -->
+                    <article class="disc-card reveal">
+                        <div class="disc-visual disc-visual--cobalt">
+                            <svg class="disc-svg" viewBox="0 0 380 210" fill="none" aria-hidden="true">
+                                <g stroke="rgba(255,255,255,0.35)" stroke-width="1">
+                                    <polygon points="10,15 110,10 140,70 60,115 10,85" fill="rgba(255,255,255,0.05)"/>
+                                    <polygon points="110,10 225,10 250,65 140,70" fill="rgba(255,255,255,0.06)"/>
+                                    <polygon points="225,10 360,10 365,95 250,65" fill="rgba(255,255,255,0.05)"/>
+                                    <polygon points="250,65 365,95 350,185 215,170 190,115" fill="rgba(255,255,255,0.07)"/>
+                                </g>
+                                <polygon points="130,62 200,98 170,178 104,174 84,118" fill="rgba(255,255,255,0.20)" stroke="#FFFFFF" stroke-width="2"/>
+                                <rect x="110" y="114" width="68" height="18" rx="3" stroke="#0A0F1C" stroke-width="1" fill="rgba(255,255,255,0.85)"/>
+                                <text x="144" y="126" text-anchor="middle" fill="#0A0F1C" font-family="Geist Mono, monospace" font-size="7.5" font-weight="600">NEXT.JS UI</text>
+                            </svg>
+                        </div>
+                        <div class="disc-body">
+                            <h3>Frontend Architecture</h3>
+                            <p>Responsive, high-speed interfaces with React.js, Next.js, TypeScript, Tailwind CSS, and Zustand/Redux.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="disc-card reveal">
+                        <div class="disc-visual disc-visual--ui">
+                            <div class="mini-ui-card">
+                                <div class="mini-ui-head">
+                                    <div class="mini-avatar">CM</div>
+                                    <div>
+                                        <div class="mini-name">API &amp; Auth Gateway</div>
+                                        <div class="mini-sub">NESTJS · REST · PAYMENTS</div>
+                                    </div>
+                                    <span class="mini-count">99.9% UP</span>
+                                </div>
+                                <div class="mini-ui-row">
+                                    <span class="mini-row-label">⬡ PostgreSQL + Prisma ORM</span>
+                                    <span class="mini-row-ok">✓ INDEXED</span>
+                                </div>
+                                <div class="mini-ui-row">
+                                    <span class="mini-row-label">◫ Stripe / Payment &amp; Auth</span>
+                                    <span class="mini-row-ok">✓ SECURE</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="disc-body">
+                            <h3>Backend &amp; APIs</h3>
+                            <p>Scalable RESTful services, authentication systems, and payment integrations in NestJS, Node.js &amp; Express.js.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="disc-card reveal">
+                        <div class="disc-visual disc-visual--hex">
+                            <svg class="disc-svg" viewBox="0 0 380 210" fill="none" aria-hidden="true">
+                                <g stroke="rgba(255,255,255,0.6)" stroke-width="1">
+                                    <polygon points="105,12 275,12 292,38 275,64 105,64 88,38" fill="rgba(255,255,255,0.22)"/>
+                                    <polygon points="105,146 275,146 292,172 275,198 105,198 88,172" fill="rgba(255,255,255,0.22)"/>
+                                </g>
+                                <text x="190" y="41" text-anchor="middle" fill="#0A0F1C" font-family="Geist Mono, monospace" font-size="9">AWS + DOCKER + CI/CD</text>
+                                <text x="190" y="175" text-anchor="middle" fill="#0A0F1C" font-family="Geist Mono, monospace" font-size="9">JEST + CODE REVIEWS</text>
+
+                                <polygon points="106,76 274,76 292,105 274,134 106,134 88,105" fill="#0A0F1C"/>
+                                <circle cx="128" cy="105" r="10" stroke="rgba(56,189,248,0.65)" stroke-width="1.2"/>
+                                <text x="148" y="102" fill="#FFFFFF" font-family="Geist, Inter, sans-serif" font-size="11.5" font-weight="500">Production Cloud Ops</text>
+                                <text x="148" y="116" fill="#94A3B8" font-family="Geist Mono, monospace" font-size="8">POSTGRES · MONGO · MYSQL</text>
+                            </svg>
+                        </div>
+                        <div class="disc-body">
+                            <h3>Cloud, DBs &amp; DevOps</h3>
+                            <p>Database modeling across PostgreSQL, MongoDB &amp; MySQL, containerized with Docker, tested via Jest, deployed on AWS.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FULL WORK EXPERIENCE (ALL RESUME BULLETS VISIBLE) -->
+        <section class="value-section" id="value" data-theme="light">
+            <div class="container">
+                <div class="value-head reveal">
+                    <h2 class="section-heading">
+                        Work Experience.<br>
+                        <span class="muted-ink">2.5+ years leading teams and shipping full-stack web applications.</span>
+                    </h2>
+                </div>
+
+                <div class="exp-grid">
+                    <!-- Role 1 -->
+                    <article class="exp-card reveal">
+                        <div class="exp-head">
+                            <div>
+                                <span class="chamfer-tag">04/2025 – PRESENT · SURAT, GUJARAT, INDIA</span>
+                                <h3>Project Lead | Full-Stack Engineer</h3>
+                                <div class="exp-company">Netizens Technologies</div>
+                            </div>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Led the successful delivery of the <strong>STEMBOTIX LMS Platform</strong>, managing a team of <strong>6–7 developers</strong> and collaborating directly with clients to transform business requirements into scalable, production-ready solutions.</li>
+                            <li>Developed and maintained full-stack applications using <strong>Next.js, Nest.js, PostgreSQL, Prisma, and AWS</strong>, taking ownership of application architecture, API development, database management, cloud infrastructure, and production deployments.</li>
+                            <li>Built and enhanced platform features serving <strong>5,500+ students, 237+ institutes, and 127+ instructors</strong>, ensuring high availability, performance, security, and a seamless user experience across the LMS ecosystem.</li>
+                            <li>Leveraged AI-powered development tools such as <strong>Cursor</strong> and <strong>Antigravity</strong> to accelerate development workflows, improve code quality, and support the management of <strong>81+ products</strong> and continuous platform enhancements.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 2 -->
+                    <article class="exp-card reveal">
+                        <div class="exp-head">
+                            <div>
+                                <span class="chamfer-tag">03/2023 – 04/2025 · SURAT, GUJARAT, INDIA</span>
+                                <h3>Full-Stack Engineer</h3>
+                                <div class="exp-company">EVENMORE</div>
+                            </div>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Developed and maintained scalable web applications using <strong>React.js, Next.js, Node.js, Express.js, MongoDB, and MySQL</strong>, delivering responsive user experiences and reliable backend functionality across multiple projects.</li>
+                            <li>Designed and integrated <strong>RESTful APIs, authentication systems, payment gateways, and third-party services</strong>, ensuring secure data flow, improved application performance, and seamless frontend-backend communication.</li>
+                            <li>Collaborated with cross-functional teams to translate business requirements into technical solutions, following <strong>code review practices, SOLID principles, and development best practices</strong> to build maintainable, scalable products.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- EDUCATION -->
+                <div class="edu-block" id="education">
+                    <div class="edu-head reveal">
+                        <span class="chamfer-tag">EDUCATION</span>
+                    </div>
+                    <div class="edu-grid">
+                        <div class="edu-card reveal">
+                            <span class="edu-year">2020 – 2024</span>
+                            <h4>Computer Science and Engineering (B.E.)</h4>
+                            <p class="edu-school">Babaria Institute of Technology</p>
+                            <span class="edu-grade">CGPA: 8.3 / 10.0</span>
+                        </div>
+                        <div class="edu-card reveal">
+                            <span class="edu-year">2018 – 2020</span>
+                            <h4>H.S.C.</h4>
+                            <p class="edu-school">P.P. Savani University</p>
+                        </div>
+                        <div class="edu-card reveal">
+                            <span class="edu-year">2016</span>
+                            <h4>S.S.C.</h4>
+                            <p class="edu-school">P.P. Savani University</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5-COLUMN TECH STACK GEOMETRIC GRID -->
+        <section class="methods-section" id="methods" data-theme="light">
+            <div class="container">
+                <h2 class="section-heading methods-title reveal">Technical skills &amp; stack</h2>
+
+                <div class="geo-grid">
+                    <div class="geo-col reveal">
+                        <div class="geo-diagram">
+                            <svg viewBox="0 0 140 120" width="132" height="114" fill="none">
+                                <polygon points="70,8 124,38 124,84 70,114 16,84 16,38" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+                                <polygon points="70,26 108,48 108,82 70,104 32,82 32,48" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="70,44 92,58 92,80 70,94 48,80 48,58" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="70,60 80,66 80,78 70,84 60,78 60,66" stroke="#2563eb" stroke-width="1.2"/>
+                            </svg>
+                        </div>
+                        <div class="geo-label">
+                            <span class="chamfer-num">1</span>
+                            <span>JS, TypeScript, HTML5, CSS3</span>
+                        </div>
+                    </div>
+
+                    <div class="geo-col reveal">
+                        <div class="geo-diagram">
+                            <svg viewBox="0 0 140 120" width="132" height="114" fill="none">
+                                <polygon points="22,48 31,42 40,48 40,106 31,112 22,106" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="44,24 53,18 62,24 62,106 53,112 44,106" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="66,46 75,40 84,46 84,74 75,80 66,74" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 3"/>
+                                <polygon points="66,80 75,74 84,80 84,106 75,112 66,106" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="88,12 97,6 106,12 106,106 97,112 88,106" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="110,48 119,42 128,48 128,106 119,112 110,106" stroke="#0a0f1c" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <div class="geo-label">
+                            <span class="chamfer-num">2</span>
+                            <span>React, Next.js, Tailwind, Redux</span>
+                        </div>
+                    </div>
+
+                    <div class="geo-col reveal">
+                        <div class="geo-diagram">
+                            <svg viewBox="0 0 140 120" width="132" height="114" fill="none">
+                                <path d="M26 84 A52 52 0 1 1 114 84 L70 58 Z" stroke="#0a0f1c" stroke-width="1"/>
+                                <path d="M38 78 A38 38 0 1 1 102 78" stroke="#0a0f1c" stroke-width="1"/>
+                                <path d="M50 72 A24 24 0 1 1 90 72" stroke="#2563eb" stroke-width="1.1"/>
+                                <path d="M34 92 A52 52 0 0 0 106 92 L70 58 Z" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+                            </svg>
+                        </div>
+                        <div class="geo-label">
+                            <span class="chamfer-num">3</span>
+                            <span>Node.js, NestJS, Express, REST</span>
+                        </div>
+                    </div>
+
+                    <div class="geo-col reveal">
+                        <div class="geo-diagram">
+                            <svg viewBox="0 0 140 120" width="132" height="114" fill="none">
+                                <polygon points="52,14 86,34 86,74 52,94 18,74 18,34" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="88,36 122,56 122,96 88,116 54,96 54,56" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 3"/>
+                            </svg>
+                        </div>
+                        <div class="geo-label">
+                            <span class="chamfer-num">4</span>
+                            <span>PostgreSQL, Prisma, MongoDB, MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="geo-col reveal">
+                        <div class="geo-diagram">
+                            <svg viewBox="0 0 140 120" width="132" height="114" fill="none">
+                                <polygon points="70,10 86,10 86,32 70,38 54,32 54,10" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="70,82 86,88 86,110 70,110 54,110 54,88" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="24,34 42,24 54,42 40,56 20,50" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="116,34 120,50 100,56 86,42 98,24" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="20,70 40,64 54,78 42,96 24,86" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="100,64 120,70 116,86 98,96 86,78" stroke="#0a0f1c" stroke-width="1"/>
+                                <polygon points="70,38 82,48 96,46 90,60 96,74 82,72 70,82 58,72 44,74 50,60 44,46 58,48" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 3"/>
+                            </svg>
+                        </div>
+                        <div class="geo-label">
+                            <span class="chamfer-num">5</span>
+                            <span>AWS, Docker, Jest, CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complete Skills Matrix -->
+                <div class="skills-matrix reveal">
+                    <div class="skill-group">
+                        <span class="chamfer-tag">LANGUAGES</span>
+                        <div class="skill-pills">
+                            <span>JavaScript</span>
+                            <span>TypeScript</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <span class="chamfer-tag">FRAMEWORKS &amp; LIBRARIES</span>
+                        <div class="skill-pills">
+                            <span>React.js</span>
+                            <span>Next.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>Nest.js</span>
+                            <span>Tailwind CSS</span>
+                            <span>Zustand / Redux</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <span class="chamfer-tag">TOOLS &amp; DATABASES</span>
+                        <div class="skill-pills">
+                            <span>AWS</span>
+                            <span>Docker</span>
+                            <span>Jest</span>
+                            <span>PostgreSQL</span>
+                            <span>MongoDB</span>
+                            <span>MySQL</span>
+                            <span>CI/CD</span>
+                            <span>Prisma</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTTOM CTA BAND -->
+        <section class="cta-section" id="contact-cta" data-theme="light">
+            <div class="container">
+                <div class="cta-band reveal">
+                    <div class="cta-left">
+                        <span class="chamfer-tag">LET US BUILD SCALABLE SOFTWARE</span>
+                        <h2 class="cta-title">
+                            Need a full-stack lead to ship<br>
+                            your next web platform?
+                        </h2>
+                    </div>
+
+                    <div class="cta-right">
+                        <p class="cta-desc">
+                            Available for Senior Full-Stack Engineer, Project Lead, and scalable cloud architecture roles.
+                        </p>
+                        <div class="cta-buttons">
+                            <a href="mailto:chintanmangroliya19@gmail.com" class="btn btn-black-sq">Contact me</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCULPTED ARCHITECTURAL MONOLITH FOOTER (COBALT & MIDNIGHT) -->
+    <footer class="footer-section" data-theme="light">
+        <div class="footer-monolith">
+            <div class="footer-bento">
+                <div class="f-pod-brand">
+                    <div class="f-brand-top">
+                        <a href="#hero" class="f-logo-word" aria-label="chintan. Home">
+                            <span>chintan<span class="dot-accent">.</span></span>
+                        </a>
+                        <a href="#top" class="f-top-orb" aria-label="Back to top">↑</a>
+                    </div>
+                    <p class="f-brand-note">
+                        Chintan Mangroliya — Software Engineer &amp; Project Lead.<br>
+                        Next.js · NestJS · PostgreSQL · Prisma · AWS.
+                    </p>
+                </div>
+
+                <div class="f-pod-nav">
+                    <div class="f-nav-col">
+                        <span class="f-nav-head">Engineering</span>
+                        <a href="#approach">Impact &amp; Metrics</a>
+                        <a href="#disciplines">Three Pillars</a>
+                        <a href="#methods">Tech Stack</a>
+                        <a href="#education">Education</a>
+                    </div>
+                    <div class="f-nav-col">
+                        <span class="f-nav-head">Experience</span>
+                        <a href="#value">Netizens Technologies</a>
+                        <a href="#value">EVENMORE</a>
+                        <a href="#value">Project Leadership</a>
+                        <a href="#approach">Key Achievements</a>
+                    </div>
+                </div>
+
+                <div class="f-pod-connect">
+                    <span class="f-nav-head">Direct Connect</span>
+                    <div class="f-chip-grid">
+                        <a href="mailto:chintanmangroliya19@gmail.com" class="f-chip">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M2 7l10 6.5L22 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                            <span>chintanmangroliya19@gmail.com</span>
+                        </a>
+                        <a href="tel:+918320825091" class="f-chip">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8"/></svg>
+                            <span>+91 83208 25091</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/chintanmangroliya/" target="_blank" rel="noopener" class="f-chip">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/chintan8320" target="_blank" rel="noopener" class="f-chip">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.21 3.44 9.63 8.2 11.19.6.11.82-.25.82-.57v-2.01c-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.72-1.33-1.72-1.09-.73.08-.72.08-.72 1.2.08 1.84 1.22 1.84 1.22 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.58-2.66-.3-5.47-1.31-5.47-5.84 0-1.29.47-2.34 1.24-3.17-.12-.3-.54-1.5.12-3.13 0 0 1.01-.32 3.3 1.21.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.53 3.3-1.21 3.3-1.21.66 1.63.24 2.83.12 3.13.77.83 1.24 1.88 1.24 3.17 0 4.54-2.81 5.54-5.48 5.83.43.36.81 1.08.81 2.18v3.23c0 .32.22.69.82.57C20.56 21.92 24 17.5 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="f-ribbon">
+                <span>&copy; 2026 Chintan Mangroliya</span>
+                <span class="f-ribbon-loc">Surat, Gujarat, India</span>
+                <span>Full-Stack Software Engineer</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CV / Milestone Detail Modal -->
+    <div class="modal-backdrop" id="infoModal" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <span class="chamfer-tag" id="modalBadge">REQUEST CV</span>
+            <h3 id="modalTitle">Request Chintan Mangroliya's CV</h3>
+            <p id="modalBody">Send an instant CV request to <strong>chintanmangroliya19@gmail.com</strong> or connect directly via LinkedIn.</p>
+            <div class="modal-actions">
+                <a href="mailto:chintanmangroliya19@gmail.com?subject=Resume%20Request%20%E2%80%94%20Software%20Engineer" class="btn btn-black-sq">Email for CV</a>
+                <a href="https://www.linkedin.com/in/chintanmangroliya/" target="_blank" rel="noopener" class="btn btn-soft-sq">LinkedIn ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="main.js?v=23"></script>
+</body>
+</html>
